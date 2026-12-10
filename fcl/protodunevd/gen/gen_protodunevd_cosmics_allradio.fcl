@@ -85,9 +85,12 @@ outputs:
  }
 }
 
-services.TFileService.fileName: "gen_protodunevd_cosmics_allradio_hist.root"
+services.TFileService.fileName: "pdvd_sim_cosmics_allradio_%tc_gen_hist.root"
+
 source.maxEvents: 1
-outputs.out1.fileName: "gen_protodunevd_cosmics_allradio.root"
+outputs.out1.fileName: "pdvd_sim_cosmics_allradio_%tc_gen.root"
 
 physics.producers.cosmicgenerator.SampleTime: 10.0e-3
 physics.producers.cosmicgenerator.TimeOffset: -5.0e-3
+
+
