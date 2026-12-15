@@ -55,6 +55,22 @@ outputs: {
    compressionLevel: 1
  }
 }
+services.WireSchemaService: @local::dune10ktvd_wire_schema_service
+
+physics.producers.tpcrawdecoder.wcls_main.configs: [
+   "pgrapher/experiment/dune10kt-vd/wcls-fdvd-sim-sigproc.jsonnet" ]
+
+# Already "service" in the stock block (just ignored there); explicit here.
+   physics.producers.tpcrawdecoder.wcls_main.params.wire_schema:  "service"
+   physics.producers.tpcrawdecoder.wcls_main.params.drift_planes: "service"
+
+# Knobs required by wcls-fdvd-sim-sigproc.jsonnet in every process_mode,
+# set to the values the legacy shim used.
+   physics.producers.tpcrawdecoder.wcls_main.params.input_depos_tag:   "IonAndScint"
+   physics.producers.tpcrawdecoder.wcls_main.params.engine:            "TbbFlow"
+   physics.producers.tpcrawdecoder.wcls_main.params.frame_tag_pattern: "daq%d"
+   physics.producers.tpcrawdecoder.wcls_main.structs.max_threads: 0
+   physics.producers.tpcrawdecoder.wcls_main.structs.process_anode_indices: "[]"
 
 ## Use fixed values instead of DB for pedestals.
 #services.DetPedestalService: @local::dune_fixedpeds
