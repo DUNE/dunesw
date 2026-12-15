@@ -94,7 +94,7 @@ services.TFileService.fileName: "gen_protodunevd_1GeV_beam_cosmics_allradio_hist
 source.maxEvents: 1
 outputs.out1.fileName: "gen_protodunevd_1GeV_beam_cosmics_allradio.root"
 
-physics.producers.generator.NominalP: "1"
+physics.producers.generator.NominalP: 1.0
 
 physics.producers.cosmicgenerator.SampleTime: 10.0e-3
 physics.producers.cosmicgenerator.TimeOffset: -5.0e-3
