@@ -1,0 +1,4 @@
+#include "gen_protodunevd_cosmics_allradio.fcl"
+
+services.DetectorPropertiesService.NumberTimeSamples: 10000
+services.DetectorPropertiesService.ReadOutWindowSize: 10000
