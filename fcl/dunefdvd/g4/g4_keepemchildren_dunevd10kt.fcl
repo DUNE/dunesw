@@ -1,0 +1,4 @@
+#include "standard_g4_dunevd10kt.fcl"
+
+services.ParticleListAction.keepEMShowerDaughters: true
+services.LArG4Parameters.KeepEMShowerDaughters: true # For legacy LArG4 but better safe than sorry
