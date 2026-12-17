@@ -52,7 +52,8 @@ dunefd_horizdrift_producers:
   pandoraTrack:       @local::dunefdhd_pandoraTrackCreation
   pandoraShower:      @local::dunefdhd_pandoraModularShowerCreation
   pandoracalo:        @local::dune10kt_calomc
-  pandorapid:        @local::standard_chi2pid
+  pandorapid:         @local::standard_chi2pid
+  ivysaurusPID:       @local::dunefdhd_ivysaurus_pid
   # pmtrack
   pmtrack:             @local::dunefd_pmalgtrackmaker
   pmtrackcalo:         @local::dune10kt_calomc
@@ -123,7 +124,8 @@ dunefd_horizdrift_pandora:
     pandoraTrack,
     pandoraShower,
     pandoracalo,
-    pandorapid
+    pandorapid,
+    ivysaurusPID
 ]
 
 dunefd_horizdrift_pmtrack:
