@@ -17,6 +17,7 @@ dunefd_vertdrift_common_producers:
     Rn222ChainPb214GenInLAr:   @local::dunevd10kt_222Rn_chain_214PbOnly_in_LAr
     Rn222ChainBi214GenInLAr:   @local::dunevd10kt_222Rn_chain_214BiOnly_in_LAr
     Rn222ChainPb210GenInLAr:   @local::dunevd10kt_222Rn_chain_210PbOnly_in_LAr
+    Rn220ChainRn220GenInLAr:   @local::dunevd10kt_220Rn_chain_220RnOnly_in_LAr
     Rn220ChainPb212GenInLAr:   @local::dunevd10kt_220Rn_chain_212PbOnly_in_LAr
     ##########################################################################
 
@@ -129,6 +130,7 @@ dunefdvd_backgrounds_common:
       Rn222ChainPb214GenInLAr,
       Rn222ChainBi214GenInLAr,
       Rn222ChainPb210GenInLAr,
+      Rn220ChainRn220GenInLAr,
       Rn220ChainPb212GenInLAr,
       # Cathode
       K40GenInCathode,

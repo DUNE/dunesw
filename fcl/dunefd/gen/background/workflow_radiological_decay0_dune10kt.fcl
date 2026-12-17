@@ -23,6 +23,7 @@ dunefd_horizdrift_common_producers:
       Rn222ChainPb214GenInLAr:  @local::dune10kt_222Rn_chain_214PbOnly_in_LAr
       Rn222ChainBi214GenInLAr:  @local::dune10kt_222Rn_chain_214BiOnly_in_LAr
       Rn222ChainPb210GenInLAr:  @local::dune10kt_222Rn_chain_210PbOnly_in_LAr
+      Rn220ChainRn220GenInLAr:  @local::dune10kt_220Rn_chain_220RnOnly_in_LAr
       Rn220ChainPb212GenInLAr:  @local::dune10kt_220Rn_chain_212PbOnly_in_LAr
       ##########################################################################
 
@@ -121,6 +122,7 @@ dunefd_backgrounds_common:
       Rn222ChainPb214GenInLAr,
       Rn222ChainBi214GenInLAr,
       Rn222ChainPb210GenInLAr,
+      Rn220ChainRn220GenInLAr,
       Rn220ChainPb212GenInLAr,
       # CPA
       K40GenInCPA,
@@ -190,6 +192,7 @@ dunefd_hd_backgrounds_1x2x6_LAr_lowRate:[
       Rn222ChainPb214GenInLAr,
       Rn222ChainBi214GenInLAr,
       Rn222ChainPb210GenInLAr,
+      Rn220ChainRn220GenInLAr,
       Rn220ChainPb212GenInLAr
 ]
 
